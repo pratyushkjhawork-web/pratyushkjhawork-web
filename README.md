@@ -1,37 +1,65 @@
 Hi, I'm Pratyush Kumar Jha 👋
 
-🎓 B.Tech Computer Science and Engineering (Core) student at VIT-AP University
+🎓 Computer Science Engineering Student at VIT-AP University
 
-I'm a developer with a strong interest in Artificial Intelligence, Machine Learning, Backend Development, and Intelligent Automation. I enjoy building software that solves real-world problems and exploring how AI can be integrated into practical applications.
+I enjoy building intelligent applications that combine Artificial Intelligence, Large Language Models (LLMs), Machine Learning, Automation, and Software Engineering to solve real-world problems.
 
-My experience primarily revolves around Python development, database management, machine learning, and application development. I enjoy turning ideas into working solutions and continuously learning new technologies through projects and hands-on experimentation.
+My interests lie at the intersection of AI products and practical engineering. I am particularly interested in developing systems that use Generative AI, LLM-powered workflows, machine learning models, and scalable backend technologies to create impactful applications.
 
-Areas of Interest
+What I'm Interested In
 
-- Artificial Intelligence & Machine Learning
-- Backend Development
+- Generative AI & Large Language Models
+- AI-Powered Applications
+- Machine Learning Systems
+- Backend Development & APIs
 - Intelligent Automation
-- Data Analysis
-- IoT-based Applications
-- Problem Solving
+- AI + IoT Solutions
+- Real-World Product Development
 
 Tech Stack
 
-Languages: Python, SQL, JavaScript, HTML, CSS
+Languages
 
-Libraries & Frameworks: Scikit-learn, Pandas, NumPy, FastAPI, Tkinter, Selenium
+- Python
+- SQL
 
-Tools & Platforms: Git, GitHub, SQLite, Replit, VS Code
+AI / ML
 
-Currently Working On
+- Scikit-learn
+- XGBoost
+- Pandas
+- NumPy
+- Feature Engineering
+- Model Evaluation
 
-- Expanding my knowledge of Machine Learning and AI
-- Building practical software solutions with real-world impact
-- Strengthening backend development skills
-- Exploring intelligent systems that combine software, automation, and AI
+Generative AI
 
-Career Goal
+- Gemini API
+- Prompt Engineering
+- LLM Integration
+- Intent Classification
 
-To become an AI/ML Engineer and contribute to building intelligent systems that solve meaningful real-world problems through technology.
+Backend & Tools
 
-📫 Reach me at: pratyushkjha.work@gmail.com
+- FastAPI
+- Flask
+- Streamlit
+- SQLite
+- Git & GitHub
+- REST APIs
+- Cloud Deployment
+
+Currently Learning
+
+- Advanced Machine Learning
+- Production AI Systems
+- Agentic AI Workflows
+- Retrieval-Augmented Generation (RAG)
+- LLM Application Development
+- Open Source Development
+
+Future Goals
+
+To build AI-powered products that combine LLMs, machine learning, automation, and software engineering to solve meaningful real-world problems at scale.
+
+📫 Email: pratyushkjha.work@gmail.com
